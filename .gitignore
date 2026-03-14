@@ -1,0 +1,22 @@
+# Terraform state files
+terraform.tfstate
+terraform.tfstate.backup
+
+# Terraform directory
+.terraform/
+.terraform.lock.hcl
+
+# Private keys - NEVER push these
+*.pem
+debobo
+terraform-key
+terraform-key.pub
+debobo.pub
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
